@@ -124,3 +124,31 @@
 {"id":124,"listing_id":"45882023638176","run_id":438,"at":"2026-12-07T08:04:28.937Z","field":"title","old_value":"McLaren 750 S Spider,MSO Paint,Lift,CarbonInterieur,360°","new_value":"McLaren Spider,MSOPaint,Lift,CarbonInterieur,360°,Memory"}
 {"id":125,"listing_id":"45882023638176","run_id":438,"at":"2026-12-07T08:04:28.937Z","field":"sub_title","old_value":"750 S Spider,MSO Paint,Lift,CarbonInterieur,360°","new_value":"Spider,MSOPaint,Lift,CarbonInterieur,360°,Memory"}
 {"id":126,"listing_id":"45882023638176","run_id":438,"at":"2026-12-07T08:04:28.937Z","field":"price_eur","old_value":"299750","new_value":"299650"}
+{"id":127,"listing_id":"426267925","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":128,"listing_id":"455696026","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"price_eur","old_value":"304840","new_value":"299440"}
+{"id":129,"listing_id":"455696026","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":130,"listing_id":"413923323","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"21% VAT","new_value":null}
+{"id":131,"listing_id":"461121594","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"20% VAT","new_value":null}
+{"id":132,"listing_id":"46776282898784","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"25% VAT","new_value":null}
+{"id":133,"listing_id":"442497570","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":134,"listing_id":"41137371579328","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":135,"listing_id":"437813261","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"21% VAT","new_value":null}
+{"id":136,"listing_id":"46772891186560","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"25% VAT","new_value":null}
+{"id":137,"listing_id":"40779638024512","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":138,"listing_id":"462151649","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":139,"listing_id":"461283073","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":140,"listing_id":"433020764","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":141,"listing_id":"48226557660416","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":142,"listing_id":"47868772643136","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"21% VAT","new_value":null}
+{"id":143,"listing_id":"458567027","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":144,"listing_id":"45882023638176","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":145,"listing_id":"42906690205856","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"21% VAT","new_value":null}
+{"id":146,"listing_id":"41133845031072","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":147,"listing_id":"39713958286752","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":148,"listing_id":"38508149293152","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"21% VAT","new_value":null}
+{"id":149,"listing_id":"461283626","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":150,"listing_id":"461192574","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"20% VAT","new_value":null}
+{"id":151,"listing_id":"460126426","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"20% VAT","new_value":null}
+{"id":152,"listing_id":"457824927","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"22% VAT","new_value":null}
+{"id":153,"listing_id":"447954123","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"25% VAT","new_value":null}
+{"id":154,"listing_id":"447412024","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
