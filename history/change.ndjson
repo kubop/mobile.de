@@ -152,3 +152,4 @@
 {"id":152,"listing_id":"457824927","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"22% VAT","new_value":null}
 {"id":153,"listing_id":"447954123","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"25% VAT","new_value":null}
 {"id":154,"listing_id":"447412024","run_id":439,"at":"2026-12-08T01:57:49.891Z","field":"vat","old_value":"19% VAT","new_value":null}
+{"id":155,"listing_id":"47868772643136","run_id":443,"at":"2026-12-10T22:37:44.937Z","field":"price_eur","old_value":"435687","new_value":"436992"}
