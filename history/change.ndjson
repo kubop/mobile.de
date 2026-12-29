@@ -155,3 +155,10 @@
 {"id":155,"listing_id":"47868772643136","run_id":443,"at":"2026-12-10T22:37:44.937Z","field":"price_eur","old_value":"435687","new_value":"436992"}
 {"id":156,"listing_id":"455696026","run_id":444,"at":"2026-12-11T15:01:48.640Z","field":"price_eur","old_value":"299440","new_value":"299220"}
 {"id":157,"listing_id":"455696026","run_id":449,"at":"2026-12-15T13:54:08.972Z","field":"price_eur","old_value":"299220","new_value":"298900"}
+{"id":158,"listing_id":"57224887826752","run_id":489,"at":"2026-12-29T19:55:57.531Z","field":"price_eur","old_value":"289900","new_value":"284900"}
+{"id":159,"listing_id":"443379399","run_id":489,"at":"2026-12-29T19:55:57.531Z","field":"price_eur","old_value":"307950","new_value":"319250"}
+{"id":160,"listing_id":"41137371579328","run_id":489,"at":"2026-12-29T19:55:57.531Z","field":"title","old_value":"McLaren 750S Spider MSO Paint,Black Pack, B&W Sound, Lif","new_value":"McLaren 750S Spider MSO Paint,Black Pa., B&W Sound, Lift"}
+{"id":161,"listing_id":"41137371579328","run_id":489,"at":"2026-12-29T19:55:57.531Z","field":"sub_title","old_value":"Spider MSO Paint,Black Pack, B&W Sound, Lif","new_value":"Spider MSO Paint,Black Pa., B&W Sound, Lift"}
+{"id":162,"listing_id":"47868772643136","run_id":489,"at":"2026-12-29T19:55:57.531Z","field":"mileage_km","old_value":"1500","new_value":"4301"}
+{"id":163,"listing_id":"461076533","run_id":489,"at":"2026-12-29T19:55:57.531Z","field":"price_eur","old_value":"275950","new_value":"269950"}
+{"id":164,"listing_id":"455696026","run_id":489,"at":"2026-12-29T19:55:57.531Z","field":"price_eur","old_value":"298900","new_value":"296000"}
